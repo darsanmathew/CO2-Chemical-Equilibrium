@@ -1,0 +1,83 @@
+# Numerical Investigation of CO₂ Chemical Equilibrium
+
+## Overview
+
+This project investigates the thermal dissociation of carbon dioxide (CO₂) into carbon monoxide (CO) and oxygen (O₂) under different temperature and pressure conditions.
+
+The chemical equilibrium composition is determined using the Gibbs free energy minimisation principles in the form of an equilibrium constant and a nonlinear equation solved using the Newton–Raphson method.
+
+## Objectives
+
+- Derive the governing equations for chemical equilibrium.
+- Reduce the equilibrium equations to a single nonlinear equation.
+- Implement the Newton–Raphson root-finding algorithm without using built-in root solvers.
+- Calculate equilibrium mole fractions of CO₂, CO and O₂.
+- Investigate the influence of temperature and pressure on chemical equilibrium.
+
+## Computational Methodology
+
+1. Calculate the standard Gibbs free energy change of the reaction.
+2. Determine the equilibrium constant.
+3. Formulate the nonlinear equilibrium equation.
+4. Solve for the dissociation variable using Newton–Raphson iteration.
+5. Calculate the equilibrium mole fractions.
+
+## Operating Conditions
+
+**Temperature:**
+1500, 2000, 2500, 3000 and 3500 K.
+
+**Pressure:**
+0.1, 1, 10 and 100 atm.
+
+## Programming Language and Tools
+
+- C
+- GCC compiler
+- Newton–Raphson numerical method
+
+## How to Run
+
+Compile the program:
+
+```bash
+gcc run.c -o equilibrium -lm
+```
+
+Execute:
+
+```bash
+./equilibrium
+```
+
+The equilibrium composition results are written to `results.txt`.
+
+## Results and Discussion
+
+The equilibrium composition is investigated as a function of temperature and pressure.
+
+The results demonstrate the influence of temperature and pressure on CO₂ dissociation and the resulting equilibrium mole fractions of CO₂, CO and O₂.
+
+## Assumptions
+
+- Ideal-gas behaviour.
+- Chemical equilibrium.
+- Standard-state Gibbs free energy data.
+- Oxygen standard Gibbs energy of formation is taken as zero.
+
+## Future Improvements
+
+- Extension to multi-species chemical equilibrium.
+- Investigation of alternative numerical root-finding methods.
+- Numerical convergence and sensitivity analysis.
+- Application to high-temperature combustion and propulsion systems.
+
+## Reference and Validation
+
+@book{moran1992fundamentals,
+  title={Fundamentals of engineering thermodynamics},
+  author={Moran, Michael J and Shapiro, Howard N and Boettner, Daisie D and Bailey, Margaret B},
+  volume={4},
+  year={1992},
+  publisher={John Wiley \& Sons, New York}
+}
